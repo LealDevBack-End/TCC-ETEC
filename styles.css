@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+:root {
+    --bg: #f9fafb;
+    --fg: #0f172a;
+    --muted: #64748b;
+    --brand: #2563eb;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--fg);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #fff;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #eee;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a {
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #475569;
+    transition: .2s;
+    border-left: 3px solid transparent;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: #eef2ff;
+    color: var(--brand);
+    border-left-color: var(--brand);
+}
+
+/* CONTEÚDO */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+.main h1 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* BOTÃO */
+.btn {
+    background: var(--brand);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
